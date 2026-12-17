@@ -73,7 +73,7 @@ export const PersonalWebsite: ProjectData = {
 
   meta: {
     type: "Website Development",
-    date: "August 3, 2026 - Present",
+    date: "August 3, 2026 - Present. (First version released on December 16, 2026)",
     /* role: "Lone Developer", */
     /* organization: "N/A", */
   },
