@@ -9,10 +9,12 @@ export const navigation: NavigationItem[] = [
 // End of ignore
 
   // This is the about page
+  /*
   {
     title: "About",
     path: "/personal-website/about",
   },
+  */
 
   // This is the projects page
   {
@@ -27,10 +29,10 @@ export const navigation: NavigationItem[] = [
   },
 
   // This is the interests page
-  {
+  /*{
     title: "Interests",
     path: "/personal-website/interests",
-  },
+  },*/
 
   // This is the contact page
   {

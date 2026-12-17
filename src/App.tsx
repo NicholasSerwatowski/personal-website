@@ -8,10 +8,16 @@ import About from "./pages/About";
 import Projects from "./pages/Projects";
   import Personal from "./pages/projects/Personal";
     import PersonalWebsitePage from "./pages/projects/personal/PersonalWebsite";
+    import ThingIDPage from "./pages/projects/personal/ThingID";
   import Archive from "./pages/projects/Archive";
     import PLVMediaAppPage from "./pages/projects/archive/PLVMediaApp";
+    import ClearEarPage from "./pages/projects/archive/ClearEar";
   import Featured from "./pages/projects/Featured";
     import CaseWindPage from "./pages/projects/featured/CaseWind";
+    import RobotArmPage from "./pages/projects/featured/RobotArm";
+    import JarOpenerPage from "./pages/projects/featured/JarOpener";
+    import CombatRobotPage from "./pages/projects/featured/CombatRobot";
+    import ManufacturedHammerPage from "./pages/projects/featured/ManufacturedHammer";
 import Experience from "./pages/Experience";
   import Education from "./pages/experience/Education";
     import CWRU from "./pages/experience/education/CWRU";
@@ -74,10 +80,16 @@ function App() {
         {/* This is the projects sub-pages */}
           <Route path="/personal-website/projects/featured" element={<Featured />} />
             <Route path="/personal-website/projects/featured/casewind" element={<CaseWindPage />} />
+            <Route path="/personal-website/projects/featured/robotarm" element={<RobotArmPage />} />
+            <Route path="/personal-website/projects/featured/jaropener" element={<JarOpenerPage />} />
+            <Route path="/personal-website/projects/featured/manufacturedhammer" element={<ManufacturedHammerPage />} />
+            <Route path="/personal-website/projects/featured/combatrobot" element={<CombatRobotPage />} />
           <Route path="/personal-website/projects/personal" element={<Personal />} />
             <Route path="/personal-website/projects/personal/personalwebsite" element={<PersonalWebsitePage />} />
+            <Route path="/personal-website/projects/personal/thingid" element={<ThingIDPage />} />
           <Route path="/personal-website/projects/archive" element={<Archive />} />
             <Route path="/personal-website/projects/archive/plvmediaapp" element={<PLVMediaAppPage />} />
+            <Route path="/personal-website/projects/archive/clearear" element={<ClearEarPage />} />
 
         {/* This is the experience page */}
         <Route path="/personal-website/experience" element={<Experience />} />

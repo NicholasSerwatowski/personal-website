@@ -1,3 +1,4 @@
+
 export const aboutIntro = {
   eyebrow: "ABOUT ME",
 
@@ -17,11 +18,11 @@ export const aboutIntro = {
     require both technical thinking and creativity.`,
   ],
 
-  imageAlt: "Nicholas Serwatowski",
+  imageAlt: undefined,
 
-  caption: "Nicholas Serwatowski",
+  caption: undefined,
 
-  captionSubtitle: "Mechanical & Aerospace Engineering",
+  captionSubtitle: undefined,
 };
 
 
@@ -129,7 +130,22 @@ export const aboutCurrently = {
 };
 
 
-export const aboutBeyondEngineering = {
+// Optional card type
+interface AboutBeyondEngineeringData {
+  eyebrow: string;
+
+  title: string;
+
+  paragraphs: string[];
+
+  card?: {
+    interestsLabel?: string;
+    interests?: string[];
+  };
+}
+
+
+export const aboutBeyondEngineering: AboutBeyondEngineeringData = {
   eyebrow: "BEYOND ENGINEERING",
 
   title: "A little more about me.",
@@ -144,15 +160,20 @@ export const aboutBeyondEngineering = {
     something, or exploring somewhere new.`,
   ],
 
-  interestsLabel: "EXPLORE MY INTERESTS",
+  /*
+  card: {
+    interestsLabel: "EXPLORE MY INTERESTS",
 
-  interests: [
-    "Books",
-    "Learning",
-    "Music",
-    "Photography",
-    "Travel",
-  ],
+    interests: [
+      "Books",
+      "Learning",
+      "Music",
+      "Photography",
+      "Travel",
+    ],
+  },
+  */
+
 };
 
 
@@ -230,7 +251,7 @@ export const aboutPath = {
       title: "Graduated High School",
 
       description:
-        `Graduated from Papillion La Vista South High School
+        `Graduated from Papillion La Vista High School
         and prepared to begin the next chapter of my education.`,
     },
 
@@ -283,16 +304,6 @@ export const aboutPath = {
         `Accepted a Residential Assistant position at Case Western
         Reserve University, taking on a new opportunity to support
         and contribute to the campus community.`,
-    },
-
-    {
-      year: "Present",
-
-      title: "Keep Building.",
-
-      description:
-        `Continuing to develop as an engineer through projects,
-        research, work, volunteering, and new challenges.`,
     },
   ],
 };

@@ -14,262 +14,398 @@ function Home() {
   return (
     <>
       {/* Hero */}
-      <header className="hero">
-        <div className="hero-content">
+      {homePage.hero && (
+        <header className="hero">
+          <div className="hero-content">
 
-          <div className="hero-copy">
+            {(homePage.hero.eyebrow ||
+              homePage.hero.name ||
+              homePage.hero.title) && (
+              <div className="hero-copy">
 
-            <p className="eyebrow">
-              {homePage.hero.eyebrow}
-            </p>
+                {homePage.hero.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.hero.eyebrow}
+                  </p>
+                )}
 
-            <h1 className="hero-name">
-              {homePage.hero.name}
-            </h1>
+                {homePage.hero.name && (
+                  <h1 className="hero-name">
+                    {homePage.hero.name}
+                  </h1>
+                )}
 
-            <p className="hero-description">
-              {homePage.hero.title}
-            </p>
+                {homePage.hero.title && (
+                  <p className="hero-description">
+                    {homePage.hero.title}
+                  </p>
+                )}
+
+              </div>
+            )}
+
+            <div className="hero-image">
+              <img
+                src={profileImage}
+                alt="Nicholas"
+                className="profile-image"
+              />
+            </div>
 
           </div>
-
-          <div className="hero-image">
-            <img
-              src={profileImage}
-              alt="Nicholas"
-              className="profile-image"
-            />
-          </div>
-
-        </div>
-      </header>
-
+        </header>
+      )}
 
       <main>
 
         {/* About */}
-        <section className="section">
+        {homePage.about && (
+          homePage.about.eyebrow ||
+          homePage.about.heading ||
+          homePage.about.paragraphs?.length ||
+          homePage.about.card?.title ||
+          homePage.about.card?.text
+        ) && (
+          <section className="section">
 
-          <div className="section-heading">
+            {(homePage.about.eyebrow ||
+              homePage.about.heading) && (
+              <div className="section-heading">
 
-            <p className="eyebrow">
-              {homePage.about.eyebrow}
-            </p>
-
-            <h2>
-              {homePage.about.heading}
-            </h2>
-
-          </div>
-
-          <div className="about-grid">
-
-            <div>
-              {homePage.about.paragraphs.map(
-                (paragraph, index) => (
-                  <p key={index}>
-                    {paragraph}
+                {homePage.about.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.about.eyebrow}
                   </p>
-                )
-              )}
-            </div>
+                )}
 
-            <div className="info-card">
+                {homePage.about.heading && (
+                  <h2>
+                    {homePage.about.heading}
+                  </h2>
+                )}
 
-              <h3>
-                {homePage.about.card.title}
-              </h3>
+              </div>
+            )}
 
-              <p>
-                {homePage.about.card.text}
-              </p>
+            {(homePage.about.paragraphs?.length ||
+              homePage.about.card?.title ||
+              homePage.about.card?.text) && (
+              <div className="about-grid">
 
-            </div>
+                {homePage.about.paragraphs?.length ? (
+                  <div>
+                    {homePage.about.paragraphs.map(
+                      (paragraph, index) => (
+                        <p key={index}>
+                          {paragraph}
+                        </p>
+                      )
+                    )}
+                  </div>
+                ) : null}
 
-          </div>
+                {(homePage.about.card?.title ||
+                  homePage.about.card?.text) && (
+                  <div className="info-card">
 
-        </section>
+                    {homePage.about.card.title && (
+                      <h3>
+                        {homePage.about.card.title}
+                      </h3>
+                    )}
+
+                    {homePage.about.card.text && (
+                      <p>
+                        {homePage.about.card.text}
+                      </p>
+                    )}
+
+                  </div>
+                )}
+
+              </div>
+            )}
+
+          </section>
+        )}
 
 
         {/* Skills */}
-        <section className="section">
+        {homePage.skills && (
+          homePage.skills.eyebrow ||
+          homePage.skills.heading ||
+          skillCategories.length > 0
+        ) && (
+          <section className="section">
 
-          <div className="section-heading">
+            {(homePage.skills.eyebrow ||
+              homePage.skills.heading) && (
+              <div className="section-heading">
 
-            <p className="eyebrow">
-              {homePage.skills.eyebrow}
-            </p>
+                {homePage.skills.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.skills.eyebrow}
+                  </p>
+                )}
 
-            <h2>
-              {homePage.skills.heading}
-            </h2>
+                {homePage.skills.heading && (
+                  <h2>
+                    {homePage.skills.heading}
+                  </h2>
+                )}
 
-          </div>
+              </div>
+            )}
 
-          <SkillsTabs
-            categories={skillCategories}
-          />
+            {skillCategories.length > 0 && (
+              <SkillsTabs
+                categories={skillCategories}
+              />
+            )}
 
-        </section>
+          </section>
+        )}
 
 
         {/* Highlights */}
-        <section className="section">
+        {homePage.highlights && (
+          homePage.highlights.eyebrow ||
+          homePage.highlights.heading ||
+          highlights.length > 0
+        ) && (
+          <section className="section">
 
-          <div className="section-heading">
+            {(homePage.highlights.eyebrow ||
+              homePage.highlights.heading) && (
+              <div className="section-heading">
 
-            <p className="eyebrow">
-              {homePage.highlights.eyebrow}
-            </p>
+                {homePage.highlights.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.highlights.eyebrow}
+                  </p>
+                )}
 
-            <h2>
-              {homePage.highlights.heading}
-            </h2>
+                {homePage.highlights.heading && (
+                  <h2>
+                    {homePage.highlights.heading}
+                  </h2>
+                )}
 
-          </div>
+              </div>
+            )}
 
-          <HighlightCarousel
-            highlights={highlights}
-          />
+            {highlights.length > 0 && (
+              <HighlightCarousel
+                highlights={highlights}
+              />
+            )}
 
-        </section>
+          </section>
+        )}
 
 
         {/* Selected Work */}
-        <section className="section">
+        {homePage.selectedWork && (
+          homePage.selectedWork.eyebrow ||
+          homePage.selectedWork.heading ||
+          homeProjects.length > 0
+        ) && (
+          <section className="section">
 
-          <div className="section-heading">
+            {(homePage.selectedWork.eyebrow ||
+              homePage.selectedWork.heading) && (
+              <div className="section-heading">
 
-            <p className="eyebrow">
-              {homePage.selectedWork.eyebrow}
-            </p>
+                {homePage.selectedWork.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.selectedWork.eyebrow}
+                  </p>
+                )}
 
-            <h2>
-              {homePage.selectedWork.heading}
-            </h2>
+                {homePage.selectedWork.heading && (
+                  <h2>
+                    {homePage.selectedWork.heading}
+                  </h2>
+                )}
 
-          </div>
+              </div>
+            )}
 
-          <div className="card-grid">
+            {homeProjects.length > 0 && (
+              <div className="card-grid">
 
-            {homeProjects.map((project) => (
+                {homeProjects.map((project) => (
+                  <article
+                    className="project-card"
+                    key={project.title}
+                  >
 
-              <article
-                className="project-card"
-                key={project.title}
-              >
+                    <h3>
+                      {project.title}
+                    </h3>
 
-                <h3>
-                  {project.title}
-                </h3>
+                    <p>
+                      {project.description}
+                    </p>
 
-                <p>
-                  {project.description}
-                </p>
+                    <div className="stack-list">
 
-                <div className="stack-list">
+                      {project.stack.map((tech) => (
+                        <span key={tech}>
+                          {tech}
+                        </span>
+                      ))}
 
-                  {project.stack.map((tech) => (
-                    <span key={tech}>
-                      {tech}
-                    </span>
-                  ))}
+                    </div>
 
-                </div>
+                  </article>
+                ))}
 
-              </article>
+              </div>
+            )}
 
-            ))}
-
-          </div>
-
-        </section>
+          </section>
+        )}
 
 
         {/* Resume */}
-        <section className="section resume-section">
+        {homePage.resume && (
+          homePage.resume.eyebrow ||
+          homePage.resume.heading ||
+          homePage.resume.previewAlt ||
+          homePage.resume.downloadText
+        ) && (
+          <section className="section resume-section">
 
-          <div className="section-heading">
+            {(homePage.resume.eyebrow ||
+              homePage.resume.heading) && (
+              <div className="section-heading">
 
-            <p className="eyebrow">
-              {homePage.resume.eyebrow}
-            </p>
+                {homePage.resume.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.resume.eyebrow}
+                  </p>
+                )}
 
-            <h2>
-              {homePage.resume.heading}
-            </h2>
+                {homePage.resume.heading && (
+                  <h2>
+                    {homePage.resume.heading}
+                  </h2>
+                )}
 
-          </div>
+              </div>
+            )}
 
-          <div className="resume-card">
+            <div className="resume-card">
 
-            <img
-              src={resumePreview}
-              alt={homePage.resume.previewAlt}
-              className="resume-preview"
-            />
+              {homePage.resume.previewAlt && (
+                <img
+                  src={resumePreview}
+                  alt={homePage.resume.previewAlt}
+                  className="resume-preview"
+                />
+              )}
 
-            <div className="resume-actions">
+              {homePage.resume.downloadText && (
+                <div className="resume-actions">
 
-              <a
-                className="button button-primary"
-                href={resumePDF}
-                download
-              >
-                {homePage.resume.downloadText}
-              </a>
+                  <a
+                    className="button button-primary"
+                    href={resumePDF}
+                    download
+                  >
+                    {homePage.resume.downloadText}
+                  </a>
+
+                </div>
+              )}
 
             </div>
 
-          </div>
-
-        </section>
+          </section>
+        )}
 
 
         {/* Contact */}
-        <section className="section contact-section">
+        {homePage.contact && (
+          homePage.contact.eyebrow ||
+          homePage.contact.heading ||
+          homePage.contact.text ||
+          (homePage.contact.email?.text &&
+            homePage.contact.email?.link) ||
+          (homePage.contact.linkedin?.text &&
+            homePage.contact.linkedin?.link)
+        ) && (
+          <section className="section contact-section">
 
-          <div className="section-heading">
+            {(homePage.contact.eyebrow ||
+              homePage.contact.heading) && (
+              <div className="section-heading">
 
-            <p className="eyebrow">
-              {homePage.contact.eyebrow}
-            </p>
+                {homePage.contact.eyebrow && (
+                  <p className="eyebrow">
+                    {homePage.contact.eyebrow}
+                  </p>
+                )}
 
-            <h2>
-              {homePage.contact.heading}
-            </h2>
+                {homePage.contact.heading && (
+                  <h2>
+                    {homePage.contact.heading}
+                  </h2>
+                )}
 
-          </div>
+              </div>
+            )}
 
-          <div className="contact-card">
+            {(homePage.contact.text ||
+              (homePage.contact.email?.text &&
+                homePage.contact.email?.link) ||
+              (homePage.contact.linkedin?.text &&
+                homePage.contact.linkedin?.link)) && (
+              <div className="contact-card">
 
-            <p>
-              {homePage.contact.text}
-            </p>
+                {homePage.contact.text && (
+                  <p>
+                    {homePage.contact.text}
+                  </p>
+                )}
 
-            <div className="hero-actions">
+                {(homePage.contact.email?.text &&
+                  homePage.contact.email?.link) ||
+                  (homePage.contact.linkedin?.text &&
+                    homePage.contact.linkedin?.link) ? (
+                  <div className="hero-actions">
 
-              <a
-                className="button button-primary"
-                href={homePage.contact.email.link}
-              >
-                {homePage.contact.email.text}
-              </a>
+                    {homePage.contact.email?.text &&
+                      homePage.contact.email?.link && (
+                        <a
+                          className="button button-primary"
+                          href={homePage.contact.email.link}
+                        >
+                          {homePage.contact.email.text}
+                        </a>
+                      )}
 
-              <a
-                className="button button-secondary"
-                href={homePage.contact.linkedin.link}
-                target="_blank"
-                rel="noreferrer"
-              >
-                {homePage.contact.linkedin.text}
-              </a>
+                    {homePage.contact.linkedin?.text &&
+                      homePage.contact.linkedin?.link && (
+                        <a
+                          className="button button-secondary"
+                          href={homePage.contact.linkedin.link}
+                          target="_blank"
+                          rel="noreferrer"
+                        >
+                          {homePage.contact.linkedin.text}
+                        </a>
+                      )}
 
-            </div>
+                  </div>
+                ) : null}
 
-          </div>
+              </div>
+            )}
 
-        </section>
+          </section>
+        )}
 
       </main>
     </>

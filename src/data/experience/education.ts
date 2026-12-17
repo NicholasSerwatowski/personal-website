@@ -187,7 +187,7 @@ export const schools: School[] = [
           {
             code: "MUEN 384",
             name: "Spartan Marching Band",
-            semester: "Fall 2025",
+            semester: "Fall 2025, Fall 2026",
             grade: "A",
           },
           {
@@ -244,6 +244,41 @@ export const schools: School[] = [
             semester: "Spring 2026",
             grade: "A",
           },
+
+          {
+            code: "EMAE 160",
+            name: "Mechanical Manufacturing",
+            semester: "Fall 2026",
+            grade: "A",
+          },
+
+          {
+            code: "ENGR 145",
+            name: "Chemistry of Materials",
+            semester: "Fall 2026",
+            grade: "A",
+          },
+
+          {
+            code: "ENGR 200",
+            name: "Statics & Strength Materials",
+            semester: "Fall 2026",
+            grade: "A",
+          },
+
+          {
+            code: "MATH 224",
+            name: "Elem Differential Equations",
+            semester: "Fall 2026",
+            grade: "A",
+          },
+
+          {
+            code: "WLIT 212",
+            name: "World Literature II",
+            semester: "Fall 2026",
+            grade: "A",
+          },
         ],
       },
 
@@ -293,7 +328,7 @@ export const schools: School[] = [
 awards: [
   {
     name: "Dean's High Honors List",
-    date: "Fall 2025, Spring 2026",
+    date: "Fall 2025, Spring 2026, Fall 2026",
     description:
       `GPA of 3.750 or higher with a minimum of 12 credit hours and 
       no Fs or NPs during the semester`,

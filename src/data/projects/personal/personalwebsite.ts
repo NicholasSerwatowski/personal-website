@@ -1,5 +1,5 @@
+
 import Logo from "../../../assets/projects/PersonalWebsite/Website.png";
-/*import FirstMeeting from "../../../assets/projects/CaseWind/FirstMeeting.png";*/
 
 export interface ProjectData {
   id: string;
@@ -31,11 +31,29 @@ export interface ProjectData {
 
   results?: string[];
 
-  gallery?: {
-    src: string;
-    title: string;
-    description: string;
-  }[];
+  gallery?: (
+    | {
+        type?: "image";
+        src: string;
+        title: string;
+        description?: string;
+      }
+    | {
+        type: "video";
+        src: string;
+        title: string;
+        description?: string;
+        poster?: string;
+        mimeType?: string;
+      }
+    | {
+        type: "pdf";
+        src: string;
+        title: string;
+        description?: string;
+        thumbnail?: string;
+      }
+  )[];
 
   skills?: string[];
 }
@@ -55,9 +73,9 @@ export const PersonalWebsite: ProjectData = {
 
   meta: {
     type: "Website Development",
-    date: "August 3, 2026",
-    role: "Lone Developer",
-    organization: "N/A",
+    date: "August 3, 2026 - Present",
+    /* role: "Lone Developer", */
+    /* organization: "N/A", */
   },
 
   overview: [
@@ -65,6 +83,7 @@ export const PersonalWebsite: ProjectData = {
     "",
   ],
 
+  /*
   contributions: [
     ``,
 
@@ -74,8 +93,9 @@ export const PersonalWebsite: ProjectData = {
 
     ``,
   ],
+  */
 
-/*
+  /*
   details: {
     paragraphs: [
       "Specific Details",
@@ -97,28 +117,49 @@ export const PersonalWebsite: ProjectData = {
       },
     ],
   },
-*/
+  */
 
+  /*
   results: [
     ``,
 
     ``,
   ],
+  */
 
-/*
+  /*
   gallery: [
+    // Image
     {
-      src: FirstMeeting,
-      title: "First Meeting Preview",
+      type: "image",
+      src: WebsiteScreenshot,
+      title: "Website Preview",
+      description: "",
+    },
+
+    // Video
+    {
+      type: "video",
+      src: WebsiteVideo,
+      title: "Website Demonstration",
+      description: "",
+      mimeType: "video/mp4",
+    },
+
+    // PDF
+    {
+      type: "pdf",
+      src: WebsiteDocumentation,
+      title: "Website Documentation",
       description: "",
     },
   ],
-*/
+  */
 
-/*
+  /*
   skills: [
     "R&D",
     "Presentation Skills",
   ],
-*/
+  */
 };

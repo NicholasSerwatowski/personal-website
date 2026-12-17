@@ -4,7 +4,7 @@ import { featuredProjects } from "../../data/projects/featured";
 const Featured = () => {
   return (
     <div className="projects-page">
-      <h1>Archive</h1>
+      <h1>Featured</h1>
 
       <div className="projects-grid">
         {featuredProjects.map((project) => (

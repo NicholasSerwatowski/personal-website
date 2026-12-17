@@ -1,9 +1,10 @@
 import CWRU from "../../assets/experience/education/cwru.jpg";
 import CWRUBotix from "../../assets/experience/work/CWRUBotix.png";
-import EWB from "../../assets/experience/work/EWB.jpg";
+/* import EWB from "../../assets/experience/work/EWB.jpg"; */
 import Papillion from "../../assets/experience/work/Papillion.jpg";
 import Runza from "../../assets/experience/work/Runza.jpg";
 import SelfEmployed from "../../assets/experience/work/SelfEmployed.jpg";
+import CaseWind from "../../assets/projects/CaseWind/CaseWind.png";
 
 export interface WorkExperience {
   title: string;
@@ -30,14 +31,16 @@ export const workExperience: WorkExperience[] = [
     type: "Part Time",
 
     description:
-      "",
+      ``,
 
     responsibilities: [
-      `Supported ~50 residents by addressing daily concerns, fostering an inclusive 
+      `Supported ~50 residents by addressing daily concerns, fostering an inclusive
       environment, and serving as a resource for resident needs`,
-      `Coordinated with 9 RAs to support a ~450-resident community 
+
+      `Coordinated with 9 RAs to support a ~450-resident community
       through on-call rotations and community engagement initiatives`,
-      `Planned resident programs while managing a $432 individual budget and 
+
+      `Planned resident programs while managing a $432 individual budget and
       contributing to a $1,505 community budget each semester`,
     ],
 
@@ -49,6 +52,44 @@ export const workExperience: WorkExperience[] = [
 */
 
     image: CWRU,
+
+/*
+    gallery: [
+      cwruImage,
+      cwruImage,
+    ],
+*/
+/*
+    relatedProjects: [
+      "",
+    ],
+*/
+  },
+
+ {
+    title: "Combat Design Captain",
+    organization: "CWRUBotix",
+    startDate: "January 6, 2027",
+    endDate: "Present",
+    location: "Cleveland, OH",
+    type: "",
+
+    description:
+      "",
+/*
+    responsibilities: [
+      ``,
+    ],
+*/
+
+/*  
+    skills: [
+      "Skill 1",
+      "Skill 2",
+    ],
+*/
+
+    image: CWRUBotix,
 
 /*
     gallery: [
@@ -75,11 +116,13 @@ export const workExperience: WorkExperience[] = [
       "",
 
     responsibilities: [
-      `Collaborated with a multidisciplinary team to design and manufacture a 
+      `Collaborated with a multidisciplinary team to design and manufacture a
       12-lb combat robot for competition`,
-      `Optimized and iterated designs to meet strict NHRL weight constraints and 
+
+      `Optimized and iterated designs to meet strict NHRL weight constraints and
       performance specifications`,
-      `Developed hands-on experience in precision fabrication using a lathe, 
+
+      `Developed hands-on experience in precision fabrication using a lathe,
       milling machine, drill press, band saw, and waterjet cutting`,
     ],
 
@@ -106,9 +149,9 @@ export const workExperience: WorkExperience[] = [
   },
 
 {
-    title: "Solar Squad Team Member",
-    organization: "Engineers Without Borders",
-    startDate: "January 16, 2026",
+    title: "Co-Founder",
+    organization: "Case Wind",
+    startDate: "February 8, 2026",
     endDate: "Present",
     location: "Cleveland, OH",
     type: "",
@@ -116,16 +159,16 @@ export const workExperience: WorkExperience[] = [
     description:
       "",
 
-/*
     responsibilities: [
-      `Supported ~50 residents by addressing daily concerns, fostering an inclusive 
-      environment, and serving as a resource for resident needs`,
-      `Coordinated with 9 RAs to support a ~450-resident community 
-      through on-call rotations and community engagement initiatives`,
-      `Planned resident programs while managing a $432 individual budget and 
-      contributing to a $1,505 community budget each semester`,
+      `Co-founded a 15-member student engineering team focused on clean
+      energy innovation, collaborative engineering, and competition preparation`,
+
+      `Designing and manufacturing a 45 cm³ model wind turbine for the Spring 2027
+      Clean Energy Workforce Competition (CWC+)`,
+
+      `Developing a controlled DC power generation system using SOLIDWORKS,
+      including custom-designed components for 3D printing and prototype development`,
     ],
-*/
 
 /*  
     skills: [
@@ -134,7 +177,7 @@ export const workExperience: WorkExperience[] = [
     ],
 */
 
-    image: EWB,
+    image: CaseWind,
 
 /*
     gallery: [
@@ -149,6 +192,38 @@ export const workExperience: WorkExperience[] = [
 */
   },
 
+/*
+{
+    title: "Solar Squad Team Member",
+    organization: "Engineers Without Borders",
+    startDate: "January 16, 2026",
+    endDate: "September 20, 2026",
+    location: "Cleveland, OH",
+    type: ``,
+
+    description:
+      ``,
+
+    responsibilities: [
+      ``,
+    ],
+
+    skills: [
+      ``,
+    ],
+
+    image: EWB,
+
+    gallery: [
+      cwruImage,
+    ],
+
+    relatedProjects: [
+      ``,
+    ],
+  },
+*/
+
   {
     title: "SumTur Amphitheater Concessions Attendant",
     organization: "City of Papillion",
@@ -161,13 +236,15 @@ export const workExperience: WorkExperience[] = [
       "",
 
     responsibilities: [
-      `Collaborated with a multidisciplinary team to prepare and deliver customer 
-      food orders, including the safe handling and preparation of alcoholic beverages in 
+      `Collaborated with a multidisciplinary team to prepare and deliver customer
+      food orders, including the safe handling and preparation of alcoholic beverages in
       compliance with service standards`,
-      `Operated the cash register by processing customer orders, communicating requests 
-      clearly to team members, and ensuring orders were completed accurately and to a high 
+
+      `Operated the cash register by processing customer orders, communicating requests
+      clearly to team members, and ensuring orders were completed accurately and to a high
       standard of customer service`,
-      `Managed cash handling and reconciled daily funds with expected revenue totals, 
+
+      `Managed cash handling and reconciled daily funds with expected revenue totals,
       utilizing spreadsheet software to maintain financial accuracy and organization`,
     ],
 
@@ -205,11 +282,14 @@ export const workExperience: WorkExperience[] = [
       "",
 
     responsibilities: [
-      `Maintained venue cleanliness by keeping all customer areas spotless, ensuring a safe and 
-      welcoming environment`,
-      `Responded promptly to customer requests, contributing to a consistently positive event 
-      experience`,
-      `Monitored amphitheater grounds and audiences, proactively addressing safety concerns`,
+      `Maintained venue cleanliness by keeping all customer areas
+      spotless, ensuring a safe and welcoming environment`,
+
+      `Responded promptly to customer requests,
+      contributing to a consistently positive event experience`,
+
+      `Monitored amphitheater grounds and audiences,
+      proactively addressing safety concerns`,
     ],
 
 /*  
@@ -246,12 +326,14 @@ export const workExperience: WorkExperience[] = [
       "",
 
     responsibilities: [
-      `Delivered high-quality lawn care services, including mowing, edging, and weed control, 
-      tailored to clients`,
-      `Performed seasonal maintenance tasks such as leaf removal and snow shoveling, 
-      ensuring property upkeep`,
-      `Built strong client relationships through reliable service, attention to detail, 
-      and consistent communication`,
+      `Delivered high-quality lawn care services, including
+      mowing, edging, and weed control, tailored to clients`,
+
+      `Performed seasonal maintenance tasks such as
+      leaf removal and snow shoveling, ensuring property upkeep`,
+
+      `Built strong client relationships through
+      reliable service, attention to detail, and consistent communication`,
     ],
 
 /*  
@@ -288,12 +370,14 @@ export const workExperience: WorkExperience[] = [
       "",
 
     responsibilities: [
-      `Provided fast, accurate order fulfillment and meal preparation to enhance 
-      overall customer satisfaction`,
-      `PMaintained a clean and safe workspace by regularly sanitizing dining areas 
-      and managing spills efficiently`,
-      `Assisted customers with inquiries and special requests, ensuring a professional 
-      and accommodating experience`,
+      `Provided fast, accurate order fulfillment and
+      meal preparation to enhance overall customer satisfaction`,
+
+      `PMaintained a clean and safe workspace by
+      regularly sanitizing dining areas and managing spills efficiently`,
+
+      `Assisted customers with inquiries and
+      special requests, ensuring a professional and accommodating experience`,
     ],
 
 /*  

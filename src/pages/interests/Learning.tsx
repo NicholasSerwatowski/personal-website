@@ -142,7 +142,6 @@ const Learning: React.FC = () => {
     <div className="learning-page">
       <header className="learning-header">
         <h1>{learningPage.title}</h1>
-
         <p>{learningPage.description}</p>
       </header>
 
@@ -323,16 +322,6 @@ const Learning: React.FC = () => {
               );
             })}
           </div>
-        </section>
-
-        {/* =====================================================
-            LEARNING PHILOSOPHY
-        ===================================================== */}
-
-        <section className="learning-philosophy">
-          <h2>{learningPage.philosophy.title}</h2>
-
-          <p>{learningPage.philosophy.description}</p>
         </section>
       </main>
 

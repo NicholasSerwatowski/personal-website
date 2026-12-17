@@ -1,3 +1,4 @@
+
 import CW from "../../../assets/projects/CaseWind/CaseWind.png";
 /*import FirstMeeting from "../../../assets/projects/CaseWind/FirstMeeting.png";*/
 
@@ -31,11 +32,29 @@ export interface ProjectData {
 
   results?: string[];
 
-  gallery?: {
-    src: string;
-    title: string;
-    description: string;
-  }[];
+  gallery?: (
+    | {
+        type?: "image";
+        src: string;
+        title: string;
+        description?: string;
+      }
+    | {
+        type: "video";
+        src: string;
+        title: string;
+        description?: string;
+        poster?: string;
+        mimeType?: string;
+      }
+    | {
+        type: "pdf";
+        src: string;
+        title: string;
+        description?: string;
+        thumbnail?: string;
+      }
+  )[];
 
   skills?: string[];
 }
@@ -61,32 +80,43 @@ export const CaseWind: ProjectData = {
   },
 
   overview: [
-    `Launched a new student engineering team with two others focusing on 
-    competing in the Collegiate Wind Competition. We are transforming an initial club 
-    idea into a structured and achievable project within an existing robotics organization 
-    at our university (CWRUBotix).`,
-    "",
+    `Co-founded a student engineering team with two others focused on
+    competing in the Clean Energy Workforce Competition (CWC+).
+    We have transformed an initial club idea into a structured engineering
+    project centered on designing and manufacturing a 45 cm³ model wind
+    turbine, with the goal of competing in Spring 2027.`,
+
+    `After evaluating the timeline and feasibility of establishing a
+    new club through the Undergraduate Student Government, I proposed
+    an approach that would allow us to prioritize team development and
+    competition preparation while avoiding the administrative delays of
+    forming a new organization.`,
+
+    `Developed a detailed planning document outlining the steps required to
+    establish the team, including defining its structure, pursuing funding
+    opportunities, and organizing responsibilities across the competition
+    timeline. I also helped initiate the team by creating shared planning
+    resources in Google Drive and establishing a Discord server for team
+    communication.`,
+
+    `Within the first couple of weeks of organizing the initiative, we
+    successfully held an initial interest meeting and assembled a committed
+    group of 15 students interested in participating in the project.`,
+
+    `Our engineering work includes designing a controlled DC power generator using
+    SOLIDWORKS and developing custom components for 3D printing as part of the
+    turbine's design and manufacturing process.`,
+
+    `This experience strengthened my skills in strategic planning, organizational
+    development, collaborative leadership, and mechanical design while helping
+    transform a concept into an active engineering initiative.`,
   ],
 
   contributions: [
-    `After evaluating the timeline and feasibility of creating a new club through 
-    the Undergraduate Student Government, I proposed an alternative approach: forming a 
-    competition-focused sub team within CWRUBotix.`,
-
-    `This strategy leveraged the organization’s existing funding structure, leadership 
-    support, and operational framework to accelerate development toward the Spring 2027 
-    competition.`,
-
-    `Developed a detailed planning document outlining the steps required to 
-    establish the team, including pitching the concept to CWRUBotix leadership, securing 
-    funding, and organizing responsibilities across the competition timeline.`,
-
-    `I also helped initiate the team by contacting organizational leadership, 
-    creating shared planning resources in Google Drive, and establishing a Discord server 
-    for team communication.`,
+    ``,
   ],
 
-/*
+  /*
   details: {
     paragraphs: [
       "Specific Details",
@@ -108,32 +138,45 @@ export const CaseWind: ProjectData = {
       },
     ],
   },
-*/
+  */
 
   results: [
-    `Within the first couple of weeks of organizing the initiative, we 
-    successfully held an initial interest meeting and assembled a committed group 
-    of students interested in participating in the project.`,
-
-    `This experience strengthened my skills in strategic planning, organizational 
-    development, and collaborative leadership while helping transform a 
-    concept into an active engineering initiative.`,
+    ``,
   ],
 
-/*
+  /*
   gallery: [
+    // Image
     {
+      type: "image",
       src: FirstMeeting,
       title: "First Meeting Preview",
       description: "",
     },
-  ],
-*/
 
-/*
+    // Video
+    {
+      type: "video",
+      src: ProjectVideo,
+      title: "Project Demonstration",
+      description: "",
+      mimeType: "video/mp4",
+    },
+
+    // PDF
+    {
+      type: "pdf",
+      src: ProjectPresentation,
+      title: "Project Presentation",
+      description: "",
+    },
+  ],
+  */
+
+  /*
   skills: [
     "R&D",
     "Presentation Skills",
   ],
-*/
+  */
 };

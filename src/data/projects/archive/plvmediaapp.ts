@@ -1,3 +1,4 @@
+
 import PLVMedia from "../../../assets/projects/PLVMediaApp/PLVMedia.jpg";
 
 export interface ProjectData {
@@ -30,11 +31,29 @@ export interface ProjectData {
 
   results?: string[];
 
-  gallery?: {
-    src: string;
-    title: string;
-    description: string;
-  }[];
+  gallery?: (
+    | {
+        type?: "image";
+        src: string;
+        title: string;
+        description?: string;
+      }
+    | {
+        type: "video";
+        src: string;
+        title: string;
+        description?: string;
+        poster?: string;
+        mimeType?: string;
+      }
+    | {
+        type: "pdf";
+        src: string;
+        title: string;
+        description?: string;
+        thumbnail?: string;
+      }
+  )[];
 
   skills?: string[];
 }
@@ -56,12 +75,13 @@ export const PLVMediaApp: ProjectData = {
     type: "Senior Capstone",
     date: "August 14, 2024 - May 9, 2025",
     role: "Lead App Developer",
-    organization: "Case Wind",
+    organization: "PLV Media",
   },
 
   overview: [
     `Led a senior capstone project within my high school’s Media Academy to 
     organize and modernize the program’s media equipment inventory.`,
+
     `This system was designed to allow students to reserve and track equipment 
     digitally, improving efficiency and long-term usability for the program.
     The project also involved leading a small team of students and communicating 
@@ -82,7 +102,7 @@ export const PLVMediaApp: ProjectData = {
     development of a concept for an equipment checkout and reservation app.`,
   ],
 
-/*
+  /*
   details: {
     paragraphs: [
       "Specific Details",
@@ -104,7 +124,7 @@ export const PLVMediaApp: ProjectData = {
       },
     ],
   },
-*/
+  */
 
   results: [
     `Through this experience, I strengthened my 
@@ -113,20 +133,39 @@ export const PLVMediaApp: ProjectData = {
     ``,
   ],
 
-/*
+  /*
   gallery: [
+    // Image
     {
-      src: FirstMeeting,
-      title: "First Meeting Preview",
-      description: "",
+      type: "image",
+      src: PLVMedia,
+      title: "PLV Media App",
+      description: "Project image.",
+    },
+
+    // Video
+    {
+      type: "video",
+      src: ProjectDemonstration,
+      title: "App Demonstration",
+      description: "Demonstration of the application.",
+      mimeType: "video/mp4",
+    },
+
+    // PDF
+    {
+      type: "pdf",
+      src: ProjectPresentation,
+      title: "Project Presentation",
+      description: "Complete project presentation.",
     },
   ],
-*/
+  */
 
-/*
+  /*
   skills: [
     "R&D",
     "Presentation Skills",
   ],
-*/
+  */
 };

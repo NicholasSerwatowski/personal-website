@@ -4,7 +4,7 @@ import { personalProjects } from "../../data/projects/personal";
 const Personal = () => {
   return (
     <div className="projects-page">
-      <h1>Featured</h1>
+      <h1>Personal</h1>
 
       <div className="projects-grid">
         {personalProjects.map((project) => (

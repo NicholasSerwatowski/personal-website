@@ -13,6 +13,7 @@
   },
   "dependencies": {
     "@vnedyalk0v/react19-simple-maps": "^2.0.10",
+    "pdfjs-dist": "^6.5.438",
     "react": "^19.2.8",
     "react-dom": "^19.2.8",
     "react-router-dom": "^7.11.0"

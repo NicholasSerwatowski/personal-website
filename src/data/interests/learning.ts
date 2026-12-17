@@ -1,5 +1,3 @@
-import HungerGames1 from "../../assets/interests/books/HungerGames1.jpg";
-
 export const developedCategories = [
   {
     name: "Engineering",
@@ -418,107 +416,23 @@ export const learningPage = {
     title: "Currently Learning",
 
     description:
-      "Things I'm actively exploring, developing, and trying to understand.",
+      "",
 
     topics: [
       {
-        id: "topic-1",
-        icon: "⚙️",
-        title: "Topic or Skill",
-        category: "Engineering",
+        id: "excel",
+        icon: "",
+        title: "Microsoft Excel",
+        category: "Personal Engineering",
         description:
-          "A subject or skill I'm currently working to develop.",
-        started: "August 2026",
+          "",
 
         milestones: [
           {
-            date: "August 2026",
-            title: "Started Learning",
+            date: "September 6 2026",
+            title: "Started Learning Foundations",
             description:
-              "Beginning to explore this subject and build a foundation.",
-            images: [
-              {
-                src: HungerGames1,
-                caption: "Learning milestone",
-              },
-            ],
-          },
-
-          {
-            date: "September 2026",
-            title: "First Milestone",
-            description:
-              "Reached an initial milestone in understanding and applying the subject.",
-            images: [
-              {
-                src: HungerGames1,
-                caption: "Learning progress",
-              },
-              {
-                src: HungerGames1,
-                caption: "Learning progress",
-              },
-            ],
-          },
-
-          {
-            date: "October 2026",
-            title: "Applied What I Learned",
-            description:
-              "Putting the knowledge into practice through a project or hands-on application.",
-            images: [],
-          },
-        ],
-      },
-
-      {
-        id: "topic-2",
-        icon: "💻",
-        title: "Topic or Skill",
-        category: "Programming",
-        description:
-          "A programming concept, language, framework, or tool I'm currently learning.",
-
-        milestones: [
-          {
-            date: "August 2026",
-            title: "Started Learning",
-            description:
-              "Beginning to explore this subject and build a foundation.",
-            images: [],
-          },
-
-          {
-            date: "September 2026",
-            title: "First Milestone",
-            description:
-              "Reached an initial milestone in understanding and applying the subject.",
-            images: [],
-          },
-        ],
-      },
-
-      {
-        id: "topic-3",
-        title: "Topic or Skill",
-        category: "Personal",
-        description:
-          "Something outside of engineering and programming that I'm currently learning.",
-
-        milestones: [
-          {
-            date: "August 2026",
-            title: "Started Learning",
-            description:
-              "Beginning to explore this subject and build a foundation.",
-            images: [],
-          },
-
-          {
-            date: "September 2026",
-            title: "First Milestone",
-            description:
-              "Reached an initial milestone in understanding and applying the subject.",
+              "",
             images: [],
           },
         ],
@@ -530,14 +444,14 @@ export const learningPage = {
     title: "Developed",
 
     description:
-      "Skills and abilities I've developed through coursework, projects, work, and personal experience.",
+      "",
   },
 
   areasOfInterest: {
     title: "Areas of Interest",
 
     description:
-      "Subjects I'm naturally drawn to and enjoy exploring.",
+      "",
 
     areas: [
       {
@@ -585,10 +499,10 @@ export const learningPage = {
   },
 
   resources: {
-    title: "Resources",
+    title: "Helpful Resources",
 
     description:
-      "Books, courses, websites, and other resources that have helped me learn.",
+      "",
 
     categories: [
       {
@@ -643,12 +557,5 @@ export const learningPage = {
         ],
       },
     ],
-  },
-
-  philosophy: {
-    title: "Learn. Build. Break. Understand.",
-
-    description:
-      "I learn best by doing. I like taking things apart, building something, testing it, breaking it, figuring out why it failed, and trying again. The goal isn't just to know how something works, but to understand why it works.",
   },
 };

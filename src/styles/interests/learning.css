@@ -400,30 +400,6 @@
 }
 
 /* =========================================================
-   LEARNING PHILOSOPHY
-========================================================= */
-
-.learning-philosophy {
-  max-width: 850px;
-  margin: 0 auto;
-  padding: 4rem 2rem;
-  border-top: 1px solid #ddd;
-  border-bottom: 1px solid #ddd;
-  text-align: center;
-}
-
-.learning-philosophy h2 {
-  margin-bottom: 1.5rem;
-  font-size: 2.25rem;
-}
-
-.learning-philosophy p {
-  max-width: 700px;
-  margin: 0 auto;
-  line-height: 1.8;
-}
-
-/* =========================================================
    LEARNING OVERLAY
 ========================================================= */
 
@@ -924,14 +900,6 @@
   .photo-lightbox-close {
     top: 1rem;
     right: 1.5rem;
-  }
-
-  .learning-philosophy {
-    padding: 3rem 1rem;
-  }
-
-  .learning-philosophy h2 {
-    font-size: 1.8rem;
   }
 }
 
