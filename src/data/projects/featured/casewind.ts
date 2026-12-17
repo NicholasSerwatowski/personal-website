@@ -112,9 +112,11 @@ export const CaseWind: ProjectData = {
     transform a concept into an active engineering initiative.`,
   ],
 
+/*
   contributions: [
     ``,
   ],
+*/
 
   /*
   details: {
@@ -140,11 +142,14 @@ export const CaseWind: ProjectData = {
   },
   */
 
+/*
   results: [
     ``,
   ],
 
-  /*
+*/
+
+/*
   gallery: [
     // Image
     {

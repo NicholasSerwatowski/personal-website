@@ -66,6 +66,7 @@ export const workExperience: WorkExperience[] = [
 */
   },
 
+/*
  {
     title: "Combat Design Captain",
     organization: "CWRUBotix",
@@ -76,33 +77,27 @@ export const workExperience: WorkExperience[] = [
 
     description:
       "",
-/*
+
     responsibilities: [
       ``,
     ],
-*/
 
-/*  
     skills: [
       "Skill 1",
       "Skill 2",
     ],
-*/
 
     image: CWRUBotix,
 
-/*
     gallery: [
-      cwruImage,
-      cwruImage,
+
     ],
-*/
-/*
+
     relatedProjects: [
       "",
     ],
-*/
   },
+*/
 
   {
     title: "Combat Team Member",

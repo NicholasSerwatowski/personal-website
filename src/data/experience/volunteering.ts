@@ -50,7 +50,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Thanksgiving,
 
     startDate: "January 2020",
-    endDate: "August, 2026",
+    endDate: "August 2026",
 
     location: "Bellevue, NE",
     type: "Community Service",
@@ -113,7 +113,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Thanksgiving,
 
     startDate: "June 2023",
-    endDate: "August, 2023",
+    endDate: "August 2023",
 
     location: "Bellevue, NE",
     type: "Community Service",
@@ -176,7 +176,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Thanksgiving,
 
     startDate: "December 2021",
-    endDate: "December, 2024",
+    endDate: "December 2024",
 
     location: "Bellevue, NE",
     type: "Community Service",
@@ -239,7 +239,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Thanksgiving,
 
     startDate: "June 2023",
-    endDate: "August, 2023",
+    endDate: "August 2023",
 
     location: "Bellevue, NE",
     type: "Community Service",
@@ -301,7 +301,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Thanksgiving,
 
     startDate: "June 2021",
-    endDate: "June, 2023",
+    endDate: "June 2023",
 
     location: "Bellevue, NE",
     type: "Community Service",
@@ -364,7 +364,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Diaper,
 
     startDate: "June 2026",
-    endDate: "June, 2026",
+    endDate: "June 2026",
 
     location: "Omaha, NE",
     type: "Community Service",
@@ -424,7 +424,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Neighborgood,
 
     startDate: "May 2026",
-    endDate: "August, 2026",
+    endDate: "August 2026",
 
     location: "Papillion, NE",
     type: "Community Service",
@@ -487,7 +487,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: Election,
 
     startDate: "May 2026",
-    endDate: "May, 2026",
+    endDate: "May 2026",
 
     location: "Papillion, NE",
     type: "Community Service",
@@ -551,7 +551,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: KYN,
 
     startDate: "November 2025",
-    endDate: "November, 2025",
+    endDate: "November 2025",
 
     location: "Cleveland, OH",
     type: "Community Service",
@@ -613,7 +613,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: BellevueTogether,
 
     startDate: "August 2022",
-    endDate: "August, 2023",
+    endDate: "August 2023",
 
     location: "Bellevue, NE",
     type: "Community Service",
@@ -676,7 +676,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: HopeLodge,
 
     startDate: "December 2025",
-    endDate: "December, 2025",
+    endDate: "December 2025",
 
     location: "Cleveland, OH",
     type: "Community Service",
@@ -739,7 +739,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     image: SHP,
 
     startDate: "September 2023",
-    endDate: "September, 2023",
+    endDate: "September 2023",
 
     location: "Papillion, NE",
     type: "Community Service",
@@ -801,7 +801,7 @@ export const volunteeringExperience: VolunteeringExperience[] = [
     // image: cwruLogo,
 
     startDate: "May 2026",
-    endDate: "June, 2026",
+    endDate: "June 2026",
 
     location: "Papillion, NE",
     type: "Community Service",
